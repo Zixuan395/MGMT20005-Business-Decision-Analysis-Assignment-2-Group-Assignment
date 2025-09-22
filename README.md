@@ -8,4 +8,5 @@ The chosen assets must satisfy the following general conditions: .    Each  must
 
 Discussion board (Canvas): as other students can also benefit from your questions and replies.
 Consultation: with prior arrangement with your tutor or lecturer. Feedback after submission: Your assignment feedback will be returned within two weeks of the due date in a rubric on the LMS site with an overall mark and intext/overall comments.
+
      Xujun Coding 📧 xujuncoding@gmail.com
